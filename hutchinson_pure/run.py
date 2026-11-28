@@ -29,6 +29,7 @@ CARTELLA_CONFIG = os.path.join(QUI, "configs")
 SCEGLI = [
     # "00_config_prova",
     # "01_matern_3niches_sparse",
+     "01_matern_3niches_sparse_no_rings_ren",
     # "02_matern_10niches_rings_low",
     # "03_matern_10niches_rings_dense",
     # "04_matern_10niches_ren_medium",
