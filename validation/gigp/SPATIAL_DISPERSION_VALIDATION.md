@@ -64,8 +64,8 @@ At beta=-1 (pure Matern/LHS coverage, exact geometric spacing), R is
 close to zero, i.e. the 100 sampled directions are close to uniformly
 spread over the sphere -- consistent with maximum repulsion. Moving
 away from beta=-1 raises R by roughly an order of magnitude, and the
-single highest value in the whole sweep is at beta=+1.00 (maximum
-attraction). Between these two endpoints, R does not increase
+highest values occur near beta=+1 (R=0.2134 at beta=0.80, R=0.2032 at
+beta=+1.00, maximum attraction). Between these two endpoints, R does not increase
 monotonically with beta: at N=100 with a single seed per beta, sampling
 noise on this statistic is large enough (see the analogous
 seed-to-seed spread documented for other quantities in
